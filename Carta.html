@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Grace ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display&display=swap" rel="stylesheet">
+
+<style>
+/* --- FONDO GENERAL --- */
+body{
+  margin:0;
+  font-family:'Playfair Display', serif;
+  scroll-behavior:smooth;
+  overflow-x:hidden;
+  background: linear-gradient(to bottom, #ffd6dc 0%, #ffb3c6 100%);
+  position: relative;
+}
+
+/* --- ESTRELLAS Y CORAZONES DEL FONDO --- */
+.corazon{
+  position:fixed;
+  bottom:-50px;
+  color:#ff7f9e;
+  animation:subir linear forwards;
+  z-index:-2;
+  font-size: 20px;
+}
+@keyframes subir{
+  0% { transform: translateY(0) scale(0.5); opacity:0.7; }
+  50% { transform: translateY(-50vh) scale(1); opacity:0.9; }
+  100% { transform: translateY(-110vh) scale(1.2); opacity:0; }
+}
+
+.petalo{
+  position:fixed;
+  top:-50px;
+  width:25px;
+  animation:caer linear forwards;
+  z-index:-2;
+}
+@keyframes caer{
+  0% { transform: translateY(0) rotate(0deg); opacity:0.7; }
+  100% { transform: translateY(110vh) rotate(360deg); opacity:0; }
+}
+
+/* --- SECCIONES --- */
+.seccion{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:40px;
+  position: relative;
+  background-size: contain; /* La imagen se ve completa */
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.textoSobreImagen{
+  position: relative;
+  z-index: 1;
+  background: rgba(0,0,0,0.4); /* Fondo semitransparente */
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 800px;
+}
+
+.textoSobreImagen p{
+  font-size: 24px;
+  color: #ffd6f6;
+  text-shadow: 2px 2px 10px #ff5ed2;
+  line-height: 1.7;
+}
+
+/* TITULOS */
+h1{
+  font-family:'Great Vibes', cursive;
+  font-size:80px;
+  color:#ffd6f6;
+  animation:brillo 2s infinite alternate;
+  text-shadow: 2px 2px 10px #ff5ed2;
+}
+
+@keyframes brillo{
+  from{text-shadow:0 0 10px #ff9de2;}
+  to{text-shadow:0 0 40px #ff9de2,0 0 80px #ff5ed2;}
+}
+
+h2{
+  font-family:'Great Vibes', cursive;
+  font-size:60px;
+  color:#ffd6f6;
+  text-shadow:0 0 25px #ff9de2;
+}
+
+/* ANIMACION SCROLL */
+.fade{
+  opacity:0;
+  transform:translateY(40px);
+  transition:1.5s;
+}
+.visible{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* BOTON FINAL */
+#botonSecreto{
+  margin-top:30px;
+  padding:15px 40px;
+  border:none;
+  border-radius:25px;
+  background:#ff5ed2;
+  color:white;
+  font-size:24px;
+  cursor:pointer;
+  box-shadow:0 0 20px #ff5ed2;
+}
+#mensajeSecreto{
+  font-size:80px;
+  color:#ff6ed2;
+  text-shadow:0 0 50px #ff9de2;
+  margin-top:20px;
+  display:none;
+  animation:aparecer 2s forwards;
+}
+@keyframes aparecer{
+  from{opacity:0; transform:scale(0.5);}
+  to{opacity:1; transform:scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+<source src="C:/Users/Jose Vicente/OneDrive/Escritorio/San valentin/Lil Silvio El Vega - Tienes La Magia.mp3.mpeg" type="audio/mpeg">
+</audio>
+
+<!-- SECCION 1 -->
+<div class="seccion fade" style="background:none;">
+  <div class="textoSobreImagen">
+    <h1>Grace Amariles</h1>
+    <p>
+    Si alguna vez alguien me preguntara dónde empezó la magia en mi vida,  
+    no señalaría un lugar ni un día… te señalaría a ti.  
+    Porque desde que existes en mi mundo, el destino dejó de ser una palabra  
+    y se volvió una certeza escrita con tu nombre.
+    </p>
+  </div>
+</div>
+
+<!-- SECCION 2 -->
+<div class="seccion fade" style="background-image: url('C:/Users/Jose Vicente/OneDrive/Escritorio/San valentin/imagenes/IMG_3475.JPG');">
+  <div class="textoSobreImagen">
+    <p>
+    Hay personas que pasan… y hay personas que marcan el alma.  
+    Tú no llegaste por casualidad, llegaste como llegan los milagros:  
+    sin avisar, sin ruido, pero cambiándolo todo.
+    </p>
+  </div>
+</div>
+
+<!-- SECCION 3 -->
+<div class="seccion fade" style="background-image: url('C:/Users/Jose Vicente/OneDrive/Escritorio/San valentin/imagenes/IMG_9064.JPG');">
+  <div class="textoSobreImagen">
+    <p>
+    No sé cuándo me enamoré de ti…  
+    tal vez cuando tu risa se volvió mi sonido favorito,  
+    o cuando tus ojos comenzaron a sentirse como hogar.  
+    Solo sé que ya no existe un mundo donde tú no estés.
+    </p>
+  </div>
+</div>
+
+<!-- SECCION 4 -->
+<div class="seccion fade" style="background-image: url('C:/Users/Jose Vicente/OneDrive/Escritorio/San valentin/imagenes/XAYY0616.JPG');">
+  <div class="textoSobreImagen">
+    <p>
+    Si amar fuera un delito, confieso que soy culpable…  
+    culpable de pensarte, soñarte y necesitarte.  
+    Porque mi corazón decidió algo que ni el tiempo podrá cambiar:  
+    elegirte todos los días de mi vida.
+    </p>
+  </div>
+</div>
+
+<!-- SECCION 5 -->
+<div class="seccion fade" style="background-image: url('C:/Users/Jose Vicente/OneDrive/Escritorio/San valentin/imagenes/IMG_9148.JPG');">
+  <div class="textoSobreImagen">
+    <p>
+    No eres solo el amor de mi vida… eres mi destino inevitable.  
+    Si viviera mil vidas, en cada una te buscaría  
+    y volvería a enamorarme de ti.
+    </p>
+  </div>
+</div>
+
+<!-- FINAL CON BOTON -->
+<div class="seccion fade" style="background:none;">
+  <div class="textoSobreImagen">
+    <h2>
+    Te amo más allá del tiempo y las palabras.  
+    Feliz Día de San Valentín ❤️
+    </h2>
+
+    <button id="botonSecreto">Toca aquí 💖</button>
+    <div id="mensajeSecreto">¡TE AMO! 💘</div>
+  </div>
+</div>
+
+<script>
+/* ANIMACION SCROLL */
+const faders=document.querySelectorAll(".fade");
+window.addEventListener("scroll",()=>{
+  faders.forEach(el=>{
+    const top=el.getBoundingClientRect().top;
+    if(top<window.innerHeight-100){
+      el.classList.add("visible");
+    }
+  });
+});
+
+/* CORAZONES ANIMADOS */
+setInterval(()=>{
+  let corazon=document.createElement("div");
+  corazon.className="corazon";
+  corazon.innerHTML="❤";
+  corazon.style.left=Math.random()*100+"%";
+  corazon.style.fontSize=(15+Math.random()*25)+"px";
+  corazon.style.animationDuration=(4+Math.random()*3)+"s";
+  document.body.appendChild(corazon);
+  setTimeout(()=>corazon.remove(),8000);
+},400);
+
+/* PETALOS */
+setInterval(()=>{
+  let petalo=document.createElement("img");
+  petalo.src="https://i.imgur.com/6qKQ8Kk.png"; // pétalo rosa
+  petalo.className="petalo";
+  petalo.style.left=Math.random()*100+"%";
+  petalo.style.animationDuration=(5+Math.random()*5)+"s";
+  document.body.appendChild(petalo);
+  setTimeout(()=>petalo.remove(),10000);
+},700);
+
+/* BOTON SECRETO */
+document.getElementById("botonSecreto").addEventListener("click", ()=>{
+  document.getElementById("mensajeSecreto").style.display="block";
+});
+</script>
+
+</body>
+</html>
